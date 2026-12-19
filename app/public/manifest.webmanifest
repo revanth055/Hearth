@@ -1,0 +1,9 @@
+{
+  "name": "Hearth Knowledge Base",
+  "short_name": "Hearth",
+  "description": "Local-first team knowledge base with offline search and encrypted sync.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f7f6f1",
+  "theme_color": "#1e1e24"
+}

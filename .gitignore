@@ -1,0 +1,11 @@
+node_modules/
+dist/
+app/node_modules/
+app/dist/
+*.sqlite
+*.db
+.env
+playwright-report/
+test-results/
+*.tsbuildinfo
+hearth-mvp.zip

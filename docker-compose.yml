@@ -1,0 +1,15 @@
+services:
+  hearth-relay:
+    build: .
+    ports:
+      - "8788:8788"
+    environment:
+      HEARTH_PORT: "8788"
+      HEARTH_SHARED_TOKEN: "${HEARTH_SHARED_TOKEN:-dev-shared-token}"
+      HEARTH_DATA_FILE: "/data/hearth-relay.json"
+    volumes:
+      - hearth_data:/data
+    restart: unless-stopped
+
+volumes:
+  hearth_data:
